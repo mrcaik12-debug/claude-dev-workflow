@@ -1,18 +1,40 @@
 # Claude Development Workflow
 
-This repository documents our approach to integrating Claude into our development workflow as an AI-powered development assistant.
+Documentation and examples for using Claude as an AI-assisted development tool.
 
-Our goal is to improve developer productivity, simplify repetitive development tasks, and accelerate improvements across the project.
+## Purpose
 
-All AI-generated code, suggestions, and modifications are subject to human review, testing, and maintainer approval before being merged.
+This repository describes a human-reviewed workflow for using Claude to assist with software development. Claude may help with code exploration, debugging, documentation, test ideas, and implementation suggestions.
 
-## Objectives
-- Improve development efficiency.
-- Assist with debugging and code analysis.
-- Support documentation and code maintenance.
-- Maintain code quality through human review.
-- Encourage responsible AI-assisted development.
+AI-generated output is not automatically trusted or merged. A maintainer must review proposed changes, run appropriate checks, and approve the contribution under the project's normal rules.
 
-## Review Policy
+## Principles
 
-Claude is used strictly as an assistant. It does not independently approve or merge contributions. All changes must pass the project's established review and testing procedures.
+- **Human ownership:** maintainers remain responsible for all project decisions and merged changes.
+- **Review before merge:** AI-generated suggestions must be inspected and validated.
+- **Test changes:** run relevant automated and manual checks.
+- **Protect sensitive information:** do not submit secrets, credentials, private user data, or confidential project material to an AI service.
+- **Be transparent:** disclose AI assistance when required by project policy.
+
+## Suggested workflow
+
+1. Identify a task and its acceptance criteria.
+2. Give Claude only the context needed for that task.
+3. Review suggestions for correctness, security, compatibility, and project conventions.
+4. Edit or reject suggestions as needed.
+5. Run tests, linters, and other required checks.
+6. Submit a pull request describing the changes and any AI assistance.
+7. Have a maintainer review and approve the pull request.
+8. Merge only after all project requirements are satisfied.
+
+## Repository contents
+
+- `CONTRIBUTING.md` — contribution expectations.
+- `DEVELOPMENT.md` — local development and validation checklist.
+- `SECURITY.md` — security reporting guidance.
+- `docs/` — workflow documentation.
+- `.github/` — pull request and issue templates.
+
+## Important
+
+This repository is a workflow/documentation starter. It does not itself integrate with Claude or automatically run AI reviews. Add implementation details only after those features actually exist.
